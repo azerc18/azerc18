@@ -101,8 +101,6 @@
 
 **Tech:** `Java 25` `Spring Boot` `PostgreSQL` `Testcontainers` `Docker`
 
-[![Case study](https://img.shields.io/badge/Case_study-azerc18.github.io-7B4FD6?style=flat-square&logo=googlechrome&logoColor=white)](https://azerc18.github.io/#quests)
-
 </td>
 <td width="50%" valign="top">
 
@@ -116,9 +114,6 @@
 - 🛡️ Admin flow for user and role management
 
 **Tech:** `Java 25` `Spring Security` `MySQL` `JWT` `Docker`
-
-[![Live](https://img.shields.io/badge/legacyvault.codes-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://legacyvault.codes)
-[![Case study](https://img.shields.io/badge/Case_study-azerc18.github.io-7B4FD6?style=flat-square&logo=googlechrome&logoColor=white)](https://azerc18.github.io/#quests)
 
 </td>
 </tr>
